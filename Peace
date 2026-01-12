@@ -1,0 +1,7 @@
+#include <stdio.h>
+#include <stdlib.>
+Define main
+int main(){
+  printf("Hello World");
+  printf("I am Sruju");
+}
